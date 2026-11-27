@@ -52,7 +52,20 @@
   "Adam Freeland": null,
   "Chocolate Star": null,
   "Lorenzo Morresi": null,
-  "Billy Hare": null
+  "Billy Hare": null,
+  "Bel Cobain": "bel.cobain",
+  "El Michels Affair": null,
+  "Ami Taf Ra": null,
+  "Tiwayo": "tiwayomusic",
+  "Tara Lily": "taralilymood",
+  "Bazaazal": "bazaazal",
+  "Radio Citizen": "radio.citizen",
+  "Visti's Vinyl Collective": null,
+  "Oriana Ikomo": null,
+  "MATTERS UNKNOWN": null,
+  "Fire! Orchestra": null,
+  "divr": null,
+  "Byron the Aquarius": null
  },
  "labels": {
   "Bastard Jazz": "bastardjazz",
@@ -77,7 +90,15 @@
   "Music For Dreams": null,
   "Mr Bongo": null,
   "We Jazz": "wejazzhelsinki",
-  "Marine Parade": null
+  "Marine Parade": null,
+  "Agogo": "agogorecords",
+  "Jazzland": null,
+  "Lovemonk": null,
+  "Mais Um": null,
+  "Record Kicks": "recordkicks",
+  "Sdban Ultra": "sdbanrecords",
+  "Timmion": null,
+  "Ubiquity": "ubiquityrecords"
  },
  "checked": {
   "Brainstory": "2026-11-14",
@@ -155,7 +176,28 @@
   "Lorenzo Morresi": "2026-11-21",
   "Billy Hare": "2026-11-21",
   "We Jazz": "2026-11-21",
-  "Marine Parade": "2026-11-21"
+  "Marine Parade": "2026-11-21",
+  "Bel Cobain": "2026-11-28",
+  "El Michels Affair": "2026-11-28",
+  "Ami Taf Ra": "2026-11-28",
+  "Tiwayo": "2026-11-28",
+  "Tara Lily": "2026-11-28",
+  "Bazaazal": "2026-11-28",
+  "Radio Citizen": "2026-11-28",
+  "Visti's Vinyl Collective": "2026-11-28",
+  "Oriana Ikomo": "2026-11-28",
+  "MATTERS UNKNOWN": "2026-11-28",
+  "Fire! Orchestra": "2026-11-28",
+  "divr": "2026-11-28",
+  "Byron the Aquarius": "2026-11-28",
+  "Agogo": "2026-11-28",
+  "Jazzland": "2026-11-28",
+  "Lovemonk": "2026-11-28",
+  "Mais Um": "2026-11-28",
+  "Record Kicks": "2026-11-28",
+  "Sdban Ultra": "2026-11-28",
+  "Timmion": "2026-11-28",
+  "Ubiquity": "2026-11-28"
  },
  "notes": {
   "Josh Johnson": "agency page eclipseprojects.org links joshuaajohn; not on an allowed official source yet",
@@ -163,6 +205,9 @@
   "Daga Voladora": "band Bandcamp links chiuchium (member Cristina Plaza's account)",
   "Dave Guy": "Big Crown artist page links hashtag.daveguy",
   "Michi": "Stones Throw artist page links michiguerrero (not michi.bandcamp.com, a different artist)",
-  "Arosa": "arosa.bandcamp.com (Rio de Janeiro) links rafael_arosa"
+  "Arosa": "arosa.bandcamp.com (Rio de Janeiro) links rafael_arosa",
+  "Sdban Ultra": "sdbanrecords.com (parent Sdban label) news page links sdbanrecords; no separate Sdban Ultra account confirmed",
+  "MATTERS UNKNOWN": "only agency page diplomatsofsound.org links mattersunknown; not an accepted official source",
+  "Radio Citizen": "radiocitizen.bandcamp.com links radio.citizen"
  }
 }
