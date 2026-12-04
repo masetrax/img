@@ -65,7 +65,16 @@
   "MATTERS UNKNOWN": null,
   "Fire! Orchestra": null,
   "divr": null,
-  "Byron the Aquarius": null
+  "Byron the Aquarius": null,
+  "Oy": "oymusic",
+  "Trish Toledo": "trishkilla",
+  "Kyla Kilzer": "kylakilzer",
+  "Jameszoo": null,
+  "Taylor Williams": null,
+  "Spirit in the Dark": null,
+  "Howie Lee": null,
+  "William Kiss": null,
+  "Clara Hill": null
  },
  "labels": {
   "Bastard Jazz": "bastardjazz",
@@ -98,7 +107,12 @@
   "Record Kicks": "recordkicks",
   "Sdban Ultra": "sdbanrecords",
   "Timmion": null,
-  "Ubiquity": "ubiquityrecords"
+  "Ubiquity": "ubiquityrecords",
+  "Daptone": "daptonerecords",
+  "Sonar Kollektiv": "sonarkollektiv",
+  "Brainfeeder": null,
+  "Schema": null,
+  "Atjazz": null
  },
  "checked": {
   "Brainstory": "2026-11-14",
@@ -197,7 +211,21 @@
   "Record Kicks": "2026-11-28",
   "Sdban Ultra": "2026-11-28",
   "Timmion": "2026-11-28",
-  "Ubiquity": "2026-11-28"
+  "Ubiquity": "2026-11-28",
+  "Oy": "2026-12-05",
+  "Trish Toledo": "2026-12-05",
+  "Kyla Kilzer": "2026-12-05",
+  "Jameszoo": "2026-12-05",
+  "Taylor Williams": "2026-12-05",
+  "Spirit in the Dark": "2026-12-05",
+  "Howie Lee": "2026-12-05",
+  "William Kiss": "2026-12-05",
+  "Clara Hill": "2026-12-05",
+  "Daptone": "2026-12-05",
+  "Sonar Kollektiv": "2026-12-05",
+  "Brainfeeder": "2026-12-05",
+  "Schema": "2026-12-05",
+  "Atjazz": "2026-12-05"
  },
  "notes": {
   "Josh Johnson": "agency page eclipseprojects.org links joshuaajohn; not on an allowed official source yet",
@@ -208,6 +236,10 @@
   "Arosa": "arosa.bandcamp.com (Rio de Janeiro) links rafael_arosa",
   "Sdban Ultra": "sdbanrecords.com (parent Sdban label) news page links sdbanrecords; no separate Sdban Ultra account confirmed",
   "MATTERS UNKNOWN": "only agency page diplomatsofsound.org links mattersunknown; not an accepted official source",
-  "Radio Citizen": "radiocitizen.bandcamp.com links radio.citizen"
+  "Radio Citizen": "radiocitizen.bandcamp.com links radio.citizen",
+  "Atjazz": "atjazzrecordcompany.bandcamp.com sidebar has no Instagram; atjazzrecordcompany.com not loaded (2026-12-05)",
+  "Oy": "oy-music.bandcamp.com sidebar links oymusic",
+  "Trish Toledo": "daptonerecords.com/artists/trish-toledo links trishkilla",
+  "Kyla Kilzer": "tru-thoughts.co.uk/artists/kyla-kilzer-max-noir links kylakilzer"
  }
 }
